@@ -1,7 +1,8 @@
 const inputs=[...document.querySelectorAll('.fields input')]
 const money=n=>'Rp'+n.toLocaleString('id-ID')
 function calc(nums){
- const n=nums.reduce((a,b)=>a+b,0),base=nums.reduce((a,b,i)=>a+b*[20000,30000,50000][i],0),bonus=Math.floor(n/10)*50000
+ nums=nums.slice(0,2)
+ const n=nums.reduce((a,b)=>a+b,0),base=nums.reduce((a,b,i)=>a+b*[20000,30000][i],0),bonus=Math.floor(n/10)*50000
  return {n,base,bonus,total:base+bonus}
 }
 function update(){
