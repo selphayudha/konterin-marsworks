@@ -1,6 +1,6 @@
 const packs=[
 ['Starter',49000,59000,100,'Buat merapikan catatan harian.',['Barcode dan input manual','Harga pokok, harga jual, dan untung harian','Stok, kulakan, dan kasbon','Struk WhatsApp, PDF, atau Bluetooth 58 mm','1 saran bisnis dasar']],
-['Pro',79000,89000,250,'Buat mencari peluang tambah untung.',['Semua fitur Starter','Semua saran Bedah KonterIN, termasuk kulakan, promo stok lama, dan paket bundling','Segmentasi pelanggan dan antrean WhatsApp manual','Poin loyalitas opsional dan ekspor CSV','Kontrol akses staf']],
+['Pro',79000,89000,250,'Buat mencari peluang tambah untung.',['Semua fitur Starter','Semua saran Asisten Bisnis, termasuk kulakan, promo stok lama, dan paket bundling','Segmentasi pelanggan dan antrean WhatsApp manual','Poin loyalitas opsional dan ekspor CSV','Kontrol akses staf']],
  ]
 const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID')
 function pricing(i){
