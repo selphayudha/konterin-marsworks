@@ -1,5 +1,5 @@
 const one=q=>document.querySelector(q),all=q=>Array.from(document.querySelectorAll(q)),motion=matchMedia('(prefers-reduced-motion:no-preference)')
-const data=[['Jumlah struk',395,401],['Rata-rata per struk',33390,32341],['Laba kotor',2258060,2186320]]
+const data=[['Jumlah struk',395,349],['Rata-rata per struk',33390,31911],['Laba kotor',2258060,1868040]]
 let current=-1
 function show(i){
  if(i===current)return
@@ -28,3 +28,4 @@ if(motion.matches&&'IntersectionObserver'in window){
 }
 const shot=one('.screens img')
 all('.options button').forEach(e=>e.onclick=()=>{all('.options button').forEach(t=>t.setAttribute('aria-pressed',t===e));shot.src=e.dataset.img+'.png';shot.alt=e.firstChild.textContent;shot.classList.remove('swap');void shot.offsetWidth;shot.classList.add('swap')})
+
